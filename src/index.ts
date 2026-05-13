@@ -85,6 +85,7 @@ export const controls = defineControls({
       }
     },
   },
+  //@ts-ignore
   'Test Resolution': import.meta.env.DEV && {
     onButtonClick() {
       const namespace = tgpu['~unstable'].namespace();
